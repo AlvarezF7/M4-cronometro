@@ -1,3 +1,58 @@
-body{
-    background-color: rgba(201, 162, 238, 0.616);
+*,
+ *::before,
+ *::after{
+    box-sizing:border-box;
+    padding: 0.5rem;
+ }   
+#cronometro{
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   height: auto;
+   width: auto;
+   border-color: rgb(154, 154, 255);
+  /* border-style:solid;
+   border-width: 0.5px;;*/
+   padding: none;
+   color: rgba(0, 0, 255, 0.568);
+}
+h3{
+   text-align: center;
+   color: rgba(0, 0, 255, 0.568);
+}
+.hour, .minutes, .seconds{
+   display: flex;
+   align-items:center;
+   text-align:center;
+   padding: 1rem;
+   height: auto;
+   width: auto;
+   border-radius: 0.5rem;
+   background-color: rgba(254, 253, 255, 0.575);
+   border-color: rgb(169, 221, 235);
+   font-weight: bold;
+   font-size: 30px;
+}
+.colon{
+   font-size: xx-large;
+}
+.btns{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  gap:3px;
+}
+#showTime, #reset, #start,#stop{
+   height: auto;
+   border-radius:10px;
+   border-width: 1.5px;
+   border-style:ridge;
+   font-weight: bold;
+   border-color: rgb(53, 53, 167);
+   background-color: rgb(53, 53, 167);
+   color:rgb(255, 255, 255);
+}
+#time:hover, #reset:hover, #start:hover{
+   background-color: rgb(35, 149, 216);
 }
