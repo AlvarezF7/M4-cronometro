@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <title>Ejercicio-Cronometro</title>
 </head>
 <body>
     <div class="container">
-        <h3>Tiempo Transcurrido</h3>
+        <h2>Tiempo Transcurrido</h2>
         <section id="cronometro">
             <span class="hour">00</span>
             <span class="colon">:</span>
@@ -17,15 +18,19 @@
             <span class="seconds">00</span>
         </section>        
         <section class="btns">
-                <button id="start">Iniciar</button>
-                <button id="reset">Reiniciar</button>
-                <button id="showTime">Mostrar tiempo</button> 
-                <button id="stop">Detener</button> 
-            </section>
+            <button id="start">Iniciar</button>
+            <button id="reset">Reiniciar</button>
+            <button id="showTime">Mostrar tiempo</button> 
+            <button id="stop"> Detener</i></button> 
+        </section><br>
+        <!------------ Ejercicio sumatoria-------------->
+        <section class="sumatoria">
+            <h2 class="title"> Base Aleatoria : </h2>
+            <span class="base"></span>
+            <button  id="suma"><i class="fa-solid fa-circle-plus" style="color: #ffffff;"></i></button>
+        </section>
     </div>
-    
-
-
     <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/sumatoria.js"></script>
 </body>
 </html>
